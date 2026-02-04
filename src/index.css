@@ -1,0 +1,20 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Papyrus";
+  color: #e2e2e2;
+}
+
+body{
+  background-color: #1f1723;
+  padding: 2rem;
+}
+
+p{
+  text-align: center;
+}
+
+a{
+  text-decoration: none;
+}

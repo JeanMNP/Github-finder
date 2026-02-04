@@ -1,0 +1,49 @@
+.repo{
+    background-color: #4995f3;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 2px solid #72deeb;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1 0 100%;
+    align-items: start;
+}
+
+.language{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+}
+
+.stats{
+    display: flex;
+    gap: 1rem;
+
+}
+.stats div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    border-radius: 3px;
+    border: 1px solid #72deeb;
+    padding-right: 0.4rem;
+}
+
+.stats svg{
+    background-color: #b22741;
+    padding: 0.2rem .4rem;
+    font-size: 2rem;
+}
+
+.repo_btn{
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    color: #72deeb;
+    background-color: #3c2f52;
+    border-radius: 5px;
+    gap:0.5rem;
+}
